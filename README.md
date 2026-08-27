@@ -3,7 +3,7 @@
 A responsive landing page built for **EB Ventures**, a household cleaning
 products brand (EB Fresh: Bleach, Toilet Wash, Liquid Soap).
 
-**Live demo:** _add your deployed URL here after deploying_
+**Live demo:** https://eb-ventures-landing-page.vercel.app/
 
 ## Tech Stack
 - React 18 + Vite
